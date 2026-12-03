@@ -50,10 +50,6 @@ export const WHISPERS=[
   "The Ashen Gate has heard men call retreat a pilgrimage.",
   "Does a Mark choose a witness, or only name one?",
   "The bells do not agree on what deserves mourning.",
-  "A crust of bread makes a poor offering to certainty.",
-  "Do the Keepers of Silence keep their own names?",
-  "What did the Cathedral call silence before the Severance?",
-  "Veyr’s rain can wash the ink. Can it wash the account?",
-  "At the end of the Seventh Day, who will still be listening?"
+  "A crust of bread makes a poor offering to certainty."
 ];
 export const SEALED={descent:['The Descent','The surveyor’s lower folio is covered in ink. Brenn keeps a candle beside the first seal.'],calendar:['The Ashen Calendar','The dates are entered. Their margins remain sealed.'],city:['The City of Veyr','Rain has swollen the ledger shut. The surface streets wait beyond this seal.'],days:['The Seven Days','The calendar is wax-sealed. Count the bells; do not mistake them for an answer.'],notices:['Notices & Rumours','The notices have not yet been nailed to this board. Listen before you repeat what you hear.'],survive:['How to Survive','Keep your water close and your last crust closer. The primer remains under seal.'],archive:['The Archive','Seven torn verses. The binding is still closed.']};

@@ -1,5 +1,5 @@
-import{RAW,WITNESSES,portrait}from'./data.js?v=135';
-import{progress,ledgerHTML,bindLedger}from'./experience.js?v=135';
+import{RAW,WITNESSES,portrait}from'./data.js?v=1353';
+import{progress,ledgerHTML,bindLedger}from'./experience.js?v=1353';
 export const INTRO_SHOTS=[
 {id:'candle',ms:3000},
 {id:'aqueduct',ms:7000,path:'backgrounds/BG_S05_Mourning_Aqueduct.png',caption:'1387 A.C. · The Ashen Calendar',cue:'rain'},
@@ -18,16 +18,16 @@ export function createArrival(host){
  root.classList.add('story-intro');root.insertAdjacentHTML('beforeend','<div class="witness-flash" hidden><div class="flash-oval"><img alt=""></div><p></p></div><div class="returning-caption" hidden></div><div class="bell-flash" aria-hidden="true"></div><div class="story-motes" aria-hidden="true">'+Array.from({length:25},(_,i)=>'<i style="left:'+((i*37)%100)+'%;animation-delay:-'+((i*7)%13)+'s;animation-duration:'+(9+i%9)+'s"></i>').join('')+'</div>');
  const flash=root.querySelector('.witness-flash'),returning=root.querySelector('.returning-caption');
  function wait(ms,signal){return new Promise(resolve=>{if(signal.aborted){resolve(false);return}let done=false;const finish=ok=>{if(done)return;done=true;clearTimeout(t);signal.removeEventListener('abort',cancel);resolve(ok)},cancel=()=>finish(false),t=setTimeout(()=>finish(true),ms);signal.addEventListener('abort',cancel,{once:true})})}
- function type(el,text,total,signal){el.textContent='';const delay=Math.max(2,Math.min(28,total/Math.max(1,text.length)));(async()=>{for(const char of text){if(signal.aborted)return;el.textContent+=char;if(!await wait(delay,signal))return}})()}
+ function type(el,text,total,signal,onDone){el.textContent='';const began=performance.now();(async()=>{while(!signal.aborted){const f=Math.min(1,(performance.now()-began)/Math.max(1,total));el.textContent=text.slice(0,Math.ceil(text.length*f));if(f===1){onDone?.();return}if(!await wait(32,signal))return}})()}
  function resetShot(){root.classList.remove('show-arrival','figure-passed','shot-flash');root.dataset.shot='';notice.hidden=true;flash.hidden=true;returning.hidden=true;captions.hidden=false;captions.innerHTML='<span class="shot-place"></span><h1 class="shot-title"></h1><p class="shot-caption"></p>';vista.style.opacity='';}
- function enter(){controller?.abort();phase='closed';root.hidden=true;root.dataset.stage='closed';document.body.classList.remove('intro-open');document.querySelectorAll('body > header,body > main,body > footer').forEach(e=>e.inert=false);host.onClose?.(from)}
+ function enter(){controller?.abort();phase='closed';root.hidden=true;root.dataset.stage='closed';document.body.classList.remove('intro-open');document.querySelectorAll('body > header,body > main,body > footer,body > .mobile-nav').forEach(e=>e.inert=false);host.onClose?.(from)}
  function ledger(){controller?.abort();phase='ledger';root.dataset.stage='ledger';root.dataset.storyElapsed=((performance.now()-started)/1000).toFixed(2);resetShot();root.classList.add('active','show-arrival','ledger-open');loader.style.display='none';captions.hidden=true;notice.hidden=false;notice.setAttribute('aria-labelledby','ledger-title');
   if(progress.name){notice.innerHTML='<section class="ledger-entry"><span class="eyebrow">WITNESS ARCHIVISTS · THE SEAL HOLDS</span><h2 id="ledger-title"></h2><p>The bells have not forgotten you.</p><button class="wax-seal" id="return-to-veyr">Enter<br>Veyr</button></section>';notice.querySelector('h2').textContent=progress.name;notice.querySelector('#return-to-veyr').onclick=enter;notice.querySelector('button').focus()}
-  else{notice.innerHTML=ledgerHTML();bindLedger(notice,()=>{host.cue?.('stamp');enter()});notice.querySelector('input').focus({preventScroll:true})}
+  else{notice.innerHTML=ledgerHTML();bindLedger(notice,()=>{host.cue?.('stamp');location.hash='/home';enter()});notice.querySelector('input').focus({preventScroll:true})}
  }
  function skip(){if(phase==='closed')return;controller?.abort();if(progress.name)enter();else ledger()}
  async function show(source,options={}){
-  controller?.abort();controller=new AbortController();const signal=controller.signal;const run=++token;from=source;started=performance.now();phase='story';root.hidden=false;root.dataset.stage='story';root.dataset.duration=String(INTRO_DURATION);root.dataset.shot='candle';root.classList.remove('active','show-arrival','figure-passed','ledger-open');notice.innerHTML=originalNotice;notice.setAttribute('aria-labelledby','arrival-title');notice.hidden=true;loader.style.display='';flash.hidden=true;captions.hidden=true;document.body.classList.add('intro-open');document.querySelectorAll('body > header,body > main,body > footer').forEach(e=>e.inert=true);document.querySelector('#skip-intro').focus();
+  controller?.abort();controller=new AbortController();const signal=controller.signal;const run=++token;from=source;started=performance.now();phase='story';root.hidden=false;root.dataset.stage='story';root.dataset.duration=String(INTRO_DURATION);root.dataset.shot='candle';root.classList.remove('active','show-arrival','figure-passed','ledger-open');notice.innerHTML=originalNotice;notice.setAttribute('aria-labelledby','arrival-title');notice.hidden=true;loader.style.display='';flash.hidden=true;captions.hidden=true;document.body.classList.add('intro-open');document.querySelectorAll('body > header,body > main,body > footer,body > .mobile-nav').forEach(e=>e.inert=true);document.querySelector('#skip-intro').focus();
   if(options.short&&progress.name){loader.style.display='none';root.classList.add('active','returning');returning.hidden=false;returning.textContent='The bells remember you, '+progress.name+'.';vista.src=RAW+'backgrounds/BG_S03_Ashen_Gate.png';if(await wait(3000,signal))enter();return}
   root.classList.remove('returning');
   // Prefetch only the approved surface views and the ten E01s while the candle burns.
@@ -46,9 +46,9 @@ export function createArrival(host){
    }else if(shot.id==='notice'){
     root.classList.remove('cover-shot');captions.hidden=true;notice.hidden=false;root.classList.add('show-arrival','story-notice');notice.querySelector('#enter-intro')?.remove();host.cue?.('stamp');
    }else{
-    root.classList.remove('cover-shot','story-notice');type(captions.querySelector('.shot-place'),shot.caption,Math.min(2000,shot.ms*.3),signal);host.cue?.(shot.cue);
+    root.classList.remove('cover-shot','story-notice');type(captions.querySelector('.shot-place'),shot.caption,Math.min(1800,shot.ms*.25),signal,()=>{if(shot.id==='bells'){host.cue?.('bell');root.classList.add('shot-flash')}});if(shot.id!=='bells')host.cue?.(shot.cue);
     if(shot.id==='gate')setTimeout(()=>{if(!signal.aborted&&root.dataset.shot==='gate')root.classList.add('figure-passed')},3200);
-    if(shot.id==='bells'&&!host.still()){root.classList.add('shot-flash');}
+
    }
    const left=shot.ms-(performance.now()-shotStart);if(left>0&&!await wait(left,signal))return;
   }

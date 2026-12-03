@@ -265,7 +265,7 @@ export const DISTRICTS=[
       "Quarantine has made an arrival into a question of intention.",
       "The Mourning Veil confuses the boundary; it is not a promise that escape is impossible."
     ],
-    "rumour": "A traveller says the same stretch of wall looked different on the return walk. The rain has made the account difficult to check.",
+    "rumour": "A traveller says the same stretch of wall looked different on the return walk. The rain has made the record difficult to check.",
     "rooms": [
       {
         "code": "S03",
@@ -305,7 +305,7 @@ export const EXTRA_INSCRIPTIONS=[
   "Two witnesses began among the Cathedral’s records and confession stalls.",
   "The bell tower counts time; its locked neighbour offers no shortcut.",
   "The white-haired paladin did not first appear at the Cathedral.",
-  "Follow her first account back to the pilgrim shelters.",
+  "Follow her first record back to the pilgrim shelters.",
   "The sightless witness listens where the city leaves its names.",
   "Dates can order stones even when names have been scraped away.",
   "No witness lists the sewers as a first arrival. Not every empty space needs a name.",
@@ -314,9 +314,9 @@ export const EXTRA_INSCRIPTIONS=[
   "The boundary can shift without moving the ink on this page.",
   "The water enters one channel and leaves another. A closed valve has a purpose.",
   "Count what remains in the basin, not only what the keeper poured.",
-  "Every First Account has a place. A portrait remembers the same place.",
+  "Every First Testimony has a place. A portrait remembers the same place.",
   "The map has nine districts and ten witnesses. Some districts hold more than one.",
-  "Brenn’s third column is what was left, not what was sold.",
+  "Opening + baked − sold is what should be left. Compare it with what Brenn counted.",
   "Carry yesterday’s counted close into the next opening stock.",
   "A name does not bind the bells to an answer.",
   "An empty signature is still entered as Unnamed."
@@ -331,23 +331,28 @@ export const LOCKED_INK={
       "VGljayB0aGUgb2F0aCBhbmQgY2hvb3NlIFNlYWwgYW5kIGVudGVyLiBUaGUgbmFtZSBtYXkgYmUgbGVmdCBibGFuay4="
     ],
     "2": [
-      "UmVhZCBlYWNoIHdpdG5lc3PigJlzIEZpcnN0IEFjY291bnQuIFRoZSBhcnJpdmFsIHBsYWNlIGlzIHdyaXR0ZW4gdGhlcmUu",
+      "UmVhZCBlYWNoIHdpdG5lc3PigJlzIEZpcnN0IFRlc3RpbW9ueS4gVGhlIGFycml2YWwgcGxhY2UgaXMgd3JpdHRlbiB0aGVyZS4=",
       "VHdvIGJlZ2FuIGF0IHRoZSBDYXRoZWRyYWwsIHR3byBpbiB0aGUgQ3Jvd25sZXNzIFdhcmQsIGFuZCB0d28gbmVhciB0aGUgQXNoZW4gR2F0ZS4gTm9ib2R5IGJlZ2FuIGluIHRoZSBzZXdlcnMgb3IgYXQgdGhlIGFxdWVkdWN0Lg==",
       "U2VyYXBoaW5lOiBPbGQgUGlsZ3JpbSBRdWFydGVyLiBNb3JnYW5uYSBhbmQgTHVjaWVuOiBDYXRoZWRyYWwuIEVsYXJhOiBJbmZpcm1hcnkuIFZlc3BlciBhbmQgQ2Fzc2lhbjogQ3Jvd25sZXNzIFdhcmQuIElzb2xkZTogQ2VtZXRlcnkuIEdhcnJpY2sgYW5kIFJvd2FuOiBBc2hlbiBHYXRlLiBBbGRyaWM6IFdlZXBpbmcgTWFya2V0Lg=="
     ],
     "3": [
-      "QnJlbm4gY291bnRzIHdoYXQgZW50ZXJlZCBhbmQgd2hhdCByZW1haW5lZC4gV2hhdCBzaG91bGQgaGF2ZSByZW1haW5lZD8=",
+      "T3BlbmluZyArIGJha2VkIOKIkiBzb2xkIGlzIHdoYXQgc2hvdWxkIGJlIGxlZnQuIENvbXBhcmUgaXQgd2l0aCB3aGF0IEJyZW5uIGNvdW50ZWQu",
       "Rm9yIGVhY2ggZGF5LCBzdWJ0cmFjdCBzb2xkIGFuZCBjb3VudGVkLWNsb3NlIGZyb20gb3BlbmluZyBwbHVzIGJha2VkLiBDYXJyeSB0aGUgY291bnRlZCBjbG9zZSBpbnRvIHRoZSBuZXh0IGRheS4=",
       "VGhlIHRocmVlIGRhaWx5IHNob3J0YWdlcyBhcmUgdHdvLCB0aHJlZSBhbmQgdHdvLiBBZGQgdGhlbSBiZWZvcmUgeW91IGVudGVyIHRoZSBtaXNzaW5nIHRvdGFsLg=="
     ]
   },
   "rewards": {
     "1": "VGhlIEFyY2hpdmlzdHMgcHJlc3MgeW91ciBuYW1lIGludG8gdGhlIHdheC4gVGhlIGZpcnN0IGNhbmRsZSBjYXRjaGVzLg==",
-    "2": "VGVuIGFycml2YWxzIGFyZSBhY2NvdW50ZWQgZm9yLiBUaGUgc2VhbHMgb24gdGhlaXIgU2Vjb25kIEFjY291bnRzIGhhdmUgbG9vc2VuZWQuIEEgdG9ybiB2ZXJzZSByZWFkczogV2UgY2FycmllZCBhIGNhbmRsZSB3aGVyZSBuYW1lcyB3ZXJlIGtlcHQu",
+    "2": "VGVuIGFycml2YWxzIGFyZSBwbGFjZWQuIFRoZSBzZWFscyBvbiB0aGVpciBTZWNvbmQgVGVzdGltb25pZXMgaGF2ZSBsb29zZW5lZC4gQSB0b3JuIHZlcnNlIHJlYWRzOiBXZSBjYXJyaWVkIGEgY2FuZGxlIHdoZXJlIG5hbWVzIHdlcmUga2VwdC4=",
     "3": "QnJlbm4gY2xvc2VzIHRoZSBib29rIHdpdGhvdXQgbG9va2luZyBhdCB0aGUgZG9vci4gQSBzZWNvbmQgdmVyc2UgcmVhZHM6IFdlIGNvdW50ZWQgdGhlIGJyZWFkLCBidXQgbm90IHdoYXQgaHVuZ2VyIGtlcHQuIFRoZSBmaXJzdCBkZXNjZW50IGlzIG5hbWVkIGluIHRoZSBtYXJnaW46IEkgwrcgT3NzdWFyeSDigJQgcHJpc29uLCBib25lLCBodW5nZXIu"
   },
   "fragments": {
     "1": "V2UgY2FycmllZCBhIGNhbmRsZSB3aGVyZSBuYW1lcyB3ZXJlIGtlcHQu",
-    "2": "V2UgY291bnRlZCB0aGUgYnJlYWQsIGJ1dCBub3Qgd2hhdCBodW5nZXIga2VwdC4="
+    "2": "V2UgY291bnRlZCB0aGUgYnJlYWQsIGJ1dCBub3Qgd2hhdCBodW5nZXIga2VwdC4=",
+    "3": "V2UgbGlzdGVuZWQgZm9yIHdvcmRzIGJldHdlZW4gcmFpbiBhbmQgc3RvbmUu",
+    "4": "V2UgaGVsZCBubyBjcm93biB0aGF0IHRoZSBjaXR5IHdvdWxkIG93bi4=",
+    "5": "V2UgbGVmdCBhIGRvb3IgZm9yIHRoZSBvbmVzIHdpdGhvdXQgbGlnaHQu",
+    "6": "V2UgYXNrZWQgd2hvIHdvdWxkIHdpdG5lc3MgdGhlIGVuZCBvZiB0aGUgbmlnaHQu",
+    "7": "SWYgbm9uZSBzcGVha3Mgb3VyIG5hbWVzLCB3aG8gd2lsbCBrbm93IHdlIHdlcmUgaGVyZT8="
   }
 };

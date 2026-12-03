@@ -1,10 +1,10 @@
 # The Hollow Psalm — Witness Ledger
 
-An original, spoiler-safe static companion to **The Hollow Psalm**. The arrival, threshold, ten witness ledgers, Veyr surface survey and the first three candle puzzles are open. Further folios remain sealed.
+An original, spoiler-safe static companion to **The Hollow Psalm**. The arrival, threshold, ten witness ledgers, Veyr surface survey and the first nine candle puzzles are open. Further folios remain sealed.
 
 ## Use
 
-Serve this directory with any static HTTP server. No build, account, backend or external JavaScript library is required. GitHub Pages serves the main branch from its root. Hash routes support direct links and browser history.
+Serve this directory with any static HTTP server. No build, record, backend or external JavaScript library is required. GitHub Pages serves the main branch from its root. Hash routes support direct links and browser history.
 
 The arrival can be skipped, replayed and used with reduced motion. Sound is original procedural WebAudio, off by default and activated by a visitor's click. Wax-sealed Omens and the candle accessibility preference are stored only in this browser, with storage failures handled gracefully. No analytics, cookies or forms transmit visitor data.
 
@@ -12,7 +12,7 @@ Phase 1.5 adds an actual radial opening in a dark overlay, carried by pointer, k
 
 ## Content
 
-Ten opening-state witness accounts. Sixteen permitted expression portraits for each witness. Thirty sealed, question-only Omens and forty unique Veyr-specific margin inscriptions. Opening impressions and short in-voice exchanges are original promotional writing; they do not quote or reveal future story events. The site itself stays in-world. An expression does not predict an outcome. Stated goals use the canon opening premises, without answers to their mysteries.
+Ten opening-state witness testimonies. Sixteen permitted expression portraits for each witness. Thirty sealed, question-only Omens and forty unique Veyr-specific margin inscriptions. Opening impressions and short in-voice exchanges are original promotional writing; they do not quote or reveal future story events. The site itself stays in-world. An expression does not predict an outcome. Stated goals use the canon opening premises, without answers to their mysteries.
 
 Only the approved wide painting and the surface gate image accompany the witness portraits. Image paths are verified against the separate public image repository manifest. Deeper places remain unnamed and locked. There is no creature gallery or outcome catalogue.
 
@@ -20,9 +20,11 @@ The current master plan is RB135. Phase 2 provides nine district drawers, 32 sur
 
 The full arrival is scheduled for **65 seconds**, not including time spent signing. It includes the three-second candle, five surface shots, all ten E01 portrait flashes, a twelve-second cover/title/tagline shot and a six-second Mark notice. Skipping goes straight to registration for an unsigned visitor; named returning visitors receive a three-second greeting. Full replay is always available. Reduced motion keeps the narrative timing without push/shake/flash motion.
 
-The owner's illustrated master map supplies the surface crop only. The title/legend/notes margins and every underground band are excluded from the shipped crop. The lower map and its washable ink bands belong to Phase 3 and are not shipped yet. T08 and T09 remain sealed, with no image URL. A survey does not prove a route.
+Phase 3 adds the lower illustrated survey under animated ink. Each band follows its candle gate; Layer VII stays partly obscured until the final seal. Crops omit map legends and notes. No underground room art or monster imagery is shipped. T08 and T09 remain sealed, with no image URL. A survey does not prove a route.
 
-The later puzzle rounds, Descent map, Second Account text and Threads, Seven Days, notices, timeline, primer, luck roller, Archive and final verse puzzle remain for the following approved phases. The engine already records earned eligibility/verse rewards so the same visitor's progress carries forward. The story destination still needs the owner's actual OOC URL before a story-launch link can be added.
+The Commonplace Book preserves 60 discoverable inscriptions and marks clue lines. Seven verse fragments have their own reading drawer. Public Second Testimonies, a ten-witness relationship web, Seven Days and a torn faction notice board follow earned progress. Six additional puzzles cover bells, a confession cipher, cemetery dates, infirmary records, signet rings and aqueduct valves. Each offers three hints and a next-place whisper. Local progress stays in the original durable store.
+
+The full timeline, survival primer, luck roller, Archive and remaining candle puzzles belong to later approved phases. The story destination still needs the owner's actual OOC URL before a story-launch link can be added.
 
 ## Credits
 

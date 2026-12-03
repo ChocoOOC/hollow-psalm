@@ -1,4 +1,4 @@
-import{RAW,EXPRESSIONS,WITNESSES,portrait,WHISPERS,SEALED}from'./data.js';
+import{RAW,EXPRESSIONS,WITNESSES,portrait,WHISPERS,SEALED}from'./data.js?v=15';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const main=$('#content'),intro=$('#intro');
 const storage={get(k){try{return localStorage.getItem('hollow.'+k)}catch{return null}},set(k,v){try{localStorage.setItem('hollow.'+k,v)}catch{}}};

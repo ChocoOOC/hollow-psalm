@@ -1,5 +1,5 @@
-import{RAW,WITNESSES,portrait,WHISPERS}from'./data.js?v=1353';
-import{DISTRICTS,EXTRA_INSCRIPTIONS,LOCKED_INK}from'./experience-data.js?v=1353';
+import{RAW,WITNESSES,portrait,WHISPERS}from'./data.js?v=1361';
+import{DISTRICTS,EXTRA_INSCRIPTIONS,LOCKED_INK}from'./experience-data.js?v=1361';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const readInk=t=>new TextDecoder().decode(Uint8Array.from(atob(t),c=>c.charCodeAt(0)));
@@ -11,7 +11,7 @@ export const progress={get owner(){return ownerActive},get journal(){return(memo
 function light(n){if(!memory.candles.includes(n))memory.candles.push(n);const f=({2:1,3:2,6:3,8:4,10:5,12:6,13:7})[n];if(f&&!memory.fragments.includes(f))memory.fragments.push(f);save()}
 export function registerExtensions(puzzle,bind,next){extraPuzzle=puzzle;extraBind=bind;extraNext=next||(()=> '')}
 let extraPuzzle=()=>'',extraBind=()=>{},extraNext=()=>'';
-export function updateCounter(){const c=$('#candle-count');if(c)c.textContent=progress.count+' / 13';const n=$('#marked-name');if(n)n.textContent=memory.name?'Marked · '+memory.name:'The ledger awaits';const m=$('#ember-mark');if(m)m.style.setProperty('--earned',(progress.count/13*100)+'%')}
+export function updateCounter(){const c=$('#candle-count');if(c)c.textContent=progress.count+' / 13';const n=$('#marked-name');if(n)n.textContent=memory.name?'Marked · '+memory.name:'The ledger awaits';const m=$('#ember-mark');if(m)m.style.setProperty('--earned',(progress.count/13*100)+'%');let dot=$('#owner-ember');if(!dot&&c){dot=document.createElement('i');dot.id='owner-ember';dot.className='owner-ember';dot.setAttribute('aria-label','Borrowed flame');c.after(dot)}if(dot)dot.hidden=!progress.owner}
 const inscription=(n)=>`<span class="whisper" tabindex="0">${esc(EXTRA_INSCRIPTIONS[n])}</span>`;
 function hints(id){return`<div class="puzzle-hints"><button type="button" data-hint="${id}">Ask Isolde <span>${Math.min(Number(memory.hints[id])||0,3)}/3</span></button><div class="hint-lines" aria-live="polite">${Array.from({length:Math.min(Number(memory.hints[id])||0,3)},(_,n)=>`<p>${esc(readInk(LOCKED_INK.hints[id][n]))}</p>`).join('')}</div></div>`}
 function bindHints(root){$$('[data-hint]',root).forEach(b=>b.onclick=()=>{const id=b.dataset.hint,n=Math.min((Number(memory.hints[id])||0)+1,3);memory.hints[id]=n;save();$('span',b).textContent=n+'/3';$('.hint-lines',b.parentElement).innerHTML=Array.from({length:n},(_,i)=>`<p>${esc(readInk(LOCKED_INK.hints[id][i]))}</p>`).join('')})}

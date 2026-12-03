@@ -1,5 +1,5 @@
-import{RAW,WITNESSES,portrait}from'./data.js?v=1353';
-import{progress,ledgerHTML,bindLedger}from'./experience.js?v=1353';
+import{RAW,WITNESSES,portrait}from'./data.js?v=1361';
+import{progress,ledgerHTML,bindLedger}from'./experience.js?v=1361';
 export const INTRO_SHOTS=[
 {id:'candle',ms:3000},
 {id:'aqueduct',ms:7000,path:'backgrounds/BG_S05_Mourning_Aqueduct.png',caption:'1387 A.C. · The Ashen Calendar',cue:'rain'},

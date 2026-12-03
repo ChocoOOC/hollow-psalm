@@ -31,3 +31,11 @@ The full timeline, survival primer, luck roller, Archive and remaining candle pu
 Story, character designs and commissioned/generated visual assets: ChocoOOC, The Hollow Psalm project. All original art is used with the owner's authorization. The arrival reference was studied only for sequence structure; no art, styling, text, music or code was copied. The horror mood is an original execution using parchment, ash, candlelight and wax.
 
 IM Fell English by Igino Marini is distributed under the SIL Open Font License; see `assets/OFL.txt`. Textures, the broken-diamond sigil, candle, hand outline and wax seals are original CSS/SVG. Audio is synthesized locally in WebAudio.
+
+## The Ashen Calendar
+
+RB136 opens the calendar at `#/calendar`: a carved dial with six eras, drag/swipe, scroll and arrow-key turning, locked-year resistance, a scorched ledger and candle-readable margins. Second lines retain their individual candle gates. The 803 Communion entry alone contains the Vessel / Chorus / Name line; 1387 remains unwritten.
+
+Eight torn slips make a bonus Ash Seal. Mouse drag, touch selection/placement and keyboard selection/placement share the same saved state. The bonus opens the wheel without awarding a candle or bypassing the separate wax seals. The Archive records Seals 0/1 or 1/1. Twelve calendar margins plus the rare seal inscription extend the Commonplace Book to 73 entries, preserving the existing 60 IDs and saved progress.
+
+Six proposed local events are labelled in the ledger and await owner review: Cathedral consecration (c.560), Infirmary opening (c.640), Ash Plague years (c.1012), loss of the houses’ crowns (c.1144), Aqueduct flood (c.1290) and quarantine edict (1386). These are provisional writing, not changes to the source bible.

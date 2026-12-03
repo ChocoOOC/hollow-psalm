@@ -8,9 +8,11 @@ Serve this directory with any static HTTP server. No build, account, backend or 
 
 The arrival can be skipped, replayed and used with reduced motion. Sound is original procedural WebAudio, off by default and activated by a visitor's click. Wax-sealed Omens and the candle accessibility preference are stored only in this browser, with storage failures handled gracefully. No analytics, cookies or forms transmit visitor data.
 
+Phase 1.5 adds an actual radial opening in a dark overlay, carried by pointer, keyboard focus or touch-hold. “Light all candles” removes the veil. Rough original SVG frames, soot/paper grain, a burnt and water-stained notice, ember-drawn hand mark, a warm gate light and one brief original shadow deepen the mood. The shadow is not a creature asset and never repeats during a single arrival. Reduced motion omits it and the frame shiver.
+
 ## Content
 
-Ten opening-state witness accounts. Sixteen permitted expression portraits for each witness. Thirty sealed, question-only Omens and forty unique margin inscriptions. Opening impressions and short in-voice exchanges are original promotional writing, explicitly distinguished from quotations of future story events. An expression does not predict an outcome.
+Ten opening-state witness accounts. Sixteen permitted expression portraits for each witness. Thirty sealed, question-only Omens and forty unique Veyr-specific margin inscriptions. Opening impressions and short in-voice exchanges are original promotional writing; they do not quote or reveal future story events. The site itself stays in-world. An expression does not predict an outcome. Stated goals use the canon opening premises, without answers to their mysteries.
 
 Only the approved wide painting and the surface gate image accompany the witness portraits. Image paths are verified against the separate public image repository manifest. Deeper places remain unnamed and locked. There is no creature gallery or outcome catalogue.
 

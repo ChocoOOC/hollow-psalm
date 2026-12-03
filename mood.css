@@ -1,0 +1,63 @@
+/* Hollow Phase 1.5 — surface patina and light, never a new narrative route. */
+:root{--x:74vw;--y:48vh;--line:#534333;--panel:#1a1712}
+body{background:radial-gradient(ellipse at 30% 65%,#33251a33,transparent 65%),#0e0e0c}
+body:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.1;background-image:url('assets/grain.svg');mix-blend-mode:screen}
+/* A dark veil with a real radial opening. The warm radius follows pointer/focus. */
+#candle-light{background:#000;mask-image:radial-gradient(circle 265px at var(--x) var(--y),transparent 0%,#0001 22%,#0006 54%,#000 100%);-webkit-mask-image:radial-gradient(circle 265px at var(--x) var(--y),transparent 0%,#0001 22%,#0006 54%,#000 100%);opacity:.48;transition:opacity .5s;z-index:6}
+#candle-light:after{content:'';position:fixed;inset:0;background:radial-gradient(circle 150px at var(--x) var(--y),#e3a65c44,transparent);mix-blend-mode:screen}
+.all-lit #candle-light{opacity:0}
+body:not(.all-lit) a:focus-visible,body:not(.all-lit) button:focus-visible{position:relative;z-index:8}
+.masthead{background:#100f0ce8;border-bottom:1px solid #6d594133;box-shadow:0 6px 25px #0005}
+.hero-art{filter:saturate(.6) sepia(.1) contrast(1.09)}
+.hero:after{background:linear-gradient(90deg,#100f0d 5%,#100f0de0 24%,#100f0d20 65%,transparent),linear-gradient(0deg,#100f0d,transparent 38%)}
+.section{position:relative}
+.section:before{content:'';position:absolute;left:2.5rem;right:2.5rem;top:0;height:18px;background:radial-gradient(ellipse 4px 7px at 50% 7px,#7b352c 90%,transparent),linear-gradient(90deg,transparent,#75604366 20%,#75604366 48%,transparent 48%,transparent 52%,#75604366 52%,#75604366 80%,transparent) 0 7px/100% 1px no-repeat;opacity:.85}
+.section.home-intro:before{display:none}
+.witness-card{border:0;background:#211b14;padding:6px;box-shadow:0 6px 19px #0009;transform:rotate(-.25deg)}
+.witness-card:nth-child(2n){transform:rotate(.3deg)}
+.witness-card:after,.dossier-image:after{content:'';position:absolute;inset:0;background:url('assets/rough-frame.svg') center/100% 100% no-repeat;z-index:4;pointer-events:none}
+.witness-card .portrait-frame:after{background:linear-gradient(135deg,#bd8d4825,transparent 70%);box-shadow:inset 0 0 50px 12px #08060499;z-index:2;transition:opacity .35s}
+.witness-card img{filter:saturate(.62) sepia(.17) contrast(1.05);transition:opacity .4s,filter .45s,transform .7s}
+.witness-card:hover img,.witness-card:focus-visible img{filter:none}
+.witness-card:hover .portrait-frame:after,.witness-card:focus-visible .portrait-frame:after{opacity:.2}
+/* Two opaque layers trade places; a settled hover cannot retain the base face. */
+.witness-card:hover .portrait-frame>img:not(.hover-portrait),.witness-card:focus-visible .portrait-frame>img:not(.hover-portrait){opacity:0}
+.witness-card .plaque{background:linear-gradient(105deg,#302619,#1a1711);border:0;box-shadow:inset 0 7px 25px #0005}
+.dossier-image{border:0;padding:10px;background:#1a1711;box-shadow:0 6px 28px #000a}
+.nav-tile{background:linear-gradient(120deg,#241c1333,transparent);border-color:#5b483866}
+.nav-ledger{border-color:#5b483866}
+.ledger-fields{border-top-style:dashed}.ledger-fields div{border-bottom-color:#59483588}
+.omen{border-color:#5e4936aa}.omen button{font-family:Fell,Georgia,serif;font-size:1.13rem}
+.omen .seal-mini{box-shadow:inset 0 0 0 3px #2b141266,1px 3px 4px #0007;transform:rotate(-9deg)}
+.marquee{background:#1b1710;border-color:#55443377}
+footer{background:#0b0c0a;border-color:#57463388}
+.intro-vista{filter:sepia(.26) saturate(.72) contrast(1.24) brightness(.78)}
+.intro:after{background:radial-gradient(ellipse at 68% 47%,transparent 0%,#09080622 30%,#070705d9 95%),linear-gradient(110deg,#3b100e33,transparent 60%)}
+.intro-lantern{position:absolute;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse 20% 39% at 68% 58%,#e0a25844,#a6622020 50%,transparent 100%);mix-blend-mode:screen;opacity:0;transition:opacity 1.5s}
+.intro.active .intro-lantern{opacity:1;animation:lantern-breathe 5s ease-in-out infinite}
+@keyframes lantern-breathe{50%{opacity:.73}}
+.rain{opacity:.3;background:repeating-linear-gradient(105deg,transparent 0 48px,#d1c5a366 49px,transparent 50px 94px);z-index:0}
+.intro-grain{opacity:.3;z-index:1}
+.intro.active:not(.show-arrival){animation:bell-shiver .38s ease-out 1}
+@keyframes bell-shiver{0%,100%{transform:none}20%{transform:translate(1px,1px)}40%{transform:translate(-2px,0)}60%{transform:translate(1px,-1px)}80%{transform:translate(-1px,1px)}}
+.gate-presence{position:absolute;left:72%;top:38%;height:26vh;max-height:300px;width:70px;z-index:-1;pointer-events:none;opacity:0;filter:blur(2px);transform:rotate(-4deg);mix-blend-mode:multiply}
+.gate-presence svg{height:100%;fill:#090b08}
+.intro.figure-passed .gate-presence{animation:passing-presence 1s linear 1 forwards}
+@keyframes passing-presence{0%{opacity:0}12%,72%{opacity:.65}100%{opacity:0}}
+.intro.show-arrival .gate-presence{visibility:hidden}
+.arrival{isolation:isolate;overflow:visible;background:radial-gradient(ellipse 26% 13% at 13% 73%,#4a2d1788,transparent 100%),radial-gradient(ellipse 20% 30% at 91% 31%,#6a421d66,transparent 100%),radial-gradient(ellipse 45% 12% at 45% 0%,#25150ce0,transparent 100%),linear-gradient(116deg,#b6a07c,#c5af88 30%,#b49a71 65%,#9e8059);box-shadow:inset 0 0 60px 20px #211209b3,0 20px 100px #000;clip-path:polygon(0 2%,5% 1%,8% 2%,14% 0,23% 1%,26% 0,36% 2%,47% 1%,52% 2%,64% 0,72% 2%,81% 0,90% 2%,99% 1%,100% 8%,98% 17%,100% 27%,99% 39%,100% 52%,98% 59%,100% 69%,99% 82%,100% 95%,98% 99%,88% 100%,83% 98%,74% 100%,64% 99%,56% 100%,48% 97%,41% 100%,31% 99%,26% 100%,15% 98%,8% 100%,1% 99%,0 91%,2% 83%,0 73%,1% 64%,0 56%,2% 47%,0 36%,1% 29%,0 18%,2% 10%)}
+.arrival:before{content:'';position:absolute;inset:0;z-index:-1;background:url('assets/grain.svg');mix-blend-mode:multiply;opacity:.47;pointer-events:none}
+.arrival:after{content:'';position:absolute;inset:13px;border:1px solid #4d341e55;transform:rotate(-.6deg);z-index:-1;pointer-events:none}
+.notice-nail{position:absolute;left:49%;top:6px;width:8px;height:24px;transform:rotate(21deg);border-radius:1px;background:linear-gradient(90deg,#171510,#81725a,#211b14);box-shadow:3px 4px 3px #3a2818aa}
+.notice-nail:before{content:'';position:absolute;left:-4px;top:-2px;width:15px;height:8px;border-radius:35%;background:linear-gradient(#8b7b62,#29231b);border:1px solid #201b14}
+.arrival .eyebrow{margin-top:.45rem;color:#473621}.arrival h2{text-shadow:1px 1px #e6d3ad33}
+.arrival .wax-seal{position:relative;transform:rotate(-7deg);border-radius:43% 54% 46% 52%;box-shadow:0 4px 4px #24130e77,inset 0 0 0 5px #36171355;background:radial-gradient(circle at 30% 30%,#953f2b,#511c19)}
+.arrival .wax-seal:before{content:'';position:absolute;inset:7px;border:1px dashed #ce977266;border-radius:50%;pointer-events:none}
+.mark-hand{opacity:.53;right:2%;bottom:3%}.mark-hand svg{stroke:#5b422b;fill:#74502d22}
+.mark-hand .burn-mark{stroke:#4e251c;stroke-dasharray:125;stroke-dashoffset:125;animation:none}
+.intro.show-arrival .burn-mark{animation:mark-burn 5s ease-in-out 1 both}
+@keyframes mark-burn{0%{stroke-dashoffset:125;stroke:#4d2c1e;filter:none}55%{stroke-dashoffset:0;stroke:#af4821;filter:drop-shadow(0 0 6px #b8491a)}100%{stroke-dashoffset:0;stroke:#6f2b1b;filter:drop-shadow(0 0 2px #a4451e)}}
+@media(max-width:760px){#candle-light{opacity:.39;mask-image:radial-gradient(circle 200px at var(--x) var(--y),transparent 0%,#0003 40%,#000 100%);-webkit-mask-image:radial-gradient(circle 200px at var(--x) var(--y),transparent 0%,#0003 40%,#000 100%)}.candle-held #candle-light{opacity:.56}.all-lit #candle-light{opacity:0}.hero:after{background:linear-gradient(0deg,#100f0d 4%,#100f0de0 40%,#100f0d22 80%,transparent)}.section:before{left:6vw;right:6vw}.intro-lantern{background:radial-gradient(ellipse 44% 34% at 70% 55%,#e0a25855,#a6622020 50%,transparent)}.gate-presence{left:75%;top:40%;width:45px;height:22vh}.arrival{padding:2.7rem 1.5rem 2rem}.dossier-image:after{inset:0}.mark-hand{bottom:2%;right:1%;width:105px;opacity:.4}}
+@media(prefers-reduced-motion:reduce){.gate-presence{display:none}.intro.show-arrival .burn-mark{stroke-dashoffset:0}.intro.active:not(.show-arrival){animation:none}.rain{animation:none}}
+.still .gate-presence{display:none}.still .intro.show-arrival .burn-mark{stroke-dashoffset:0}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:7;background:radial-gradient(circle 180px at var(--x) var(--y),#d28b3923,transparent);mix-blend-mode:screen;transition:opacity .5s}.all-lit:after{opacity:0}

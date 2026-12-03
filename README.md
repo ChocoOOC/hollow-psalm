@@ -1,6 +1,6 @@
 # The Hollow Psalm — Witness Ledger
 
-An original, spoiler-safe static companion to **The Hollow Psalm**. Phase I opens the arrival, threshold, witness gallery and ten individual witness ledgers. Other sections are visibly sealed pending review.
+An original, spoiler-safe static companion to **The Hollow Psalm**. The arrival, threshold, ten witness ledgers, Veyr surface survey and the first three candle puzzles are open. Further folios remain sealed.
 
 ## Use
 
@@ -16,7 +16,13 @@ Ten opening-state witness accounts. Sixteen permitted expression portraits for e
 
 Only the approved wide painting and the surface gate image accompany the witness portraits. Image paths are verified against the separate public image repository manifest. Deeper places remain unnamed and locked. There is no creature gallery or outcome catalogue.
 
-The City, Seven Days, notices, survival primer, luck roller and seven-fragment puzzle are deferred to Phase II. Their routes explain that they are sealed; they do not simulate unfinished functionality. The story destination will need the owner's actual OOC URL before a story-launch link can be added.
+The current master plan is RB135. Phase 2 provides nine district drawers, 32 surface room backgrounds, the signature, first-arrival placement and bread-ledger puzzles, three escalating hints per puzzle, a thirteen-candle progress store, two earned verse fragments and a scoped reset. Placement supports drag-and-drop, selected-chip/map clicks, and labelled selects for keyboard/touch. Answer checks use SHA-256; reward/hint text is lightly encoded. This is a static puzzle speed bump, not a secrecy or security boundary.
+
+The full arrival is scheduled for **65 seconds**, not including time spent signing. It includes the three-second candle, five surface shots, all ten E01 portrait flashes, a twelve-second cover/title/tagline shot and a six-second Mark notice. Skipping goes straight to registration for an unsigned visitor; named returning visitors receive a three-second greeting. Full replay is always available. Reduced motion keeps the narrative timing without push/shake/flash motion.
+
+The owner's illustrated master map supplies the surface crop only. The title/legend/notes margins and every underground band are excluded from the shipped crop. The lower map and its washable ink bands belong to Phase 3 and are not shipped yet. T08 and T09 remain sealed, with no image URL. A survey does not prove a route.
+
+The later puzzle rounds, Descent map, Second Account text and Threads, Seven Days, notices, timeline, primer, luck roller, Archive and final verse puzzle remain for the following approved phases. The engine already records earned eligibility/verse rewards so the same visitor's progress carries forward. The story destination still needs the owner's actual OOC URL before a story-launch link can be added.
 
 ## Credits
 

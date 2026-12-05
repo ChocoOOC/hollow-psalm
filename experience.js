@@ -1,5 +1,5 @@
-import{RAW,WITNESSES,portrait,WHISPERS}from'./data.js?v=1361';
-import{DISTRICTS,EXTRA_INSCRIPTIONS,LOCKED_INK}from'./experience-data.js?v=1361';
+import{RAW,WITNESSES,portrait,WHISPERS}from'./data.js?v=1362';
+import{DISTRICTS,EXTRA_INSCRIPTIONS,LOCKED_INK}from'./experience-data.js?v=1362';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const readInk=t=>new TextDecoder().decode(Uint8Array.from(atob(t),c=>c.charCodeAt(0)));

@@ -1,12 +1,12 @@
-import{RAW,WITNESSES,portrait}from'./data.js?v=1361';
-import{progress,ledgerHTML,bindLedger}from'./experience.js?v=1361';
+import{RAW,WITNESSES,portrait}from'./data.js?v=1362';
+import{progress,ledgerHTML,bindLedger}from'./experience.js?v=1362';
 export const INTRO_SHOTS=[
 {id:'candle',ms:3000},
-{id:'aqueduct',ms:7000,path:'backgrounds/BG_S05_Mourning_Aqueduct.png',caption:'1387 A.C. · The Ashen Calendar',cue:'rain'},
-{id:'gate',ms:8000,path:'backgrounds/BG_S03_Ashen_Gate.png',caption:'The Principality of Veyr — Under Quarantine',cue:'chain'},
-{id:'market',ms:7000,path:'backgrounds/BG_M01_Empty_Square.png',caption:'The bread is counted. The doors are counted. The dead are not.',cue:'murmur'},
-{id:'cemetery',ms:7000,path:'backgrounds/BG_S01_Cemetery_of_Unspoken_Names.png',caption:'Here lie the ones whose names were never spoken.',cue:'wind'},
-{id:'bells',ms:7000,path:'backgrounds/BG_T05_Grand_Bell_Tower.png',caption:'In 1387, the bells rang for ten.',cue:'bell'},
+{id:'aqueduct',ms:7000,path:'bg/S05.png',caption:'1387 A.C. · The Ashen Calendar',cue:'rain'},
+{id:'gate',ms:8000,path:'bg/S03.png',caption:'The Principality of Veyr — Under Quarantine',cue:'chain'},
+{id:'market',ms:7000,path:'bg/M01.png',caption:'The bread is counted. The doors are counted. The dead are not.',cue:'murmur'},
+{id:'cemetery',ms:7000,path:'bg/S01.png',caption:'Here lie the ones whose names were never spoken.',cue:'wind'},
+{id:'bells',ms:7000,path:'bg/T05.png',caption:'In 1387, the bells rang for ten.',cue:'bell'},
 {id:'ten',ms:8000},
 {id:'cover',ms:12000,path:'assets/cover.jpg',caption:'THE HOLLOW PSALM'},
 {id:'notice',ms:6000}
@@ -28,7 +28,7 @@ export function createArrival(host){
  function skip(){if(phase==='closed')return;controller?.abort();if(progress.name)enter();else ledger()}
  async function show(source,options={}){
   controller?.abort();controller=new AbortController();const signal=controller.signal;const run=++token;from=source;started=performance.now();phase='story';root.hidden=false;root.dataset.stage='story';root.dataset.duration=String(INTRO_DURATION);root.dataset.shot='candle';root.classList.remove('active','show-arrival','figure-passed','ledger-open');notice.innerHTML=originalNotice;notice.setAttribute('aria-labelledby','arrival-title');notice.hidden=true;loader.style.display='';flash.hidden=true;captions.hidden=true;document.body.classList.add('intro-open');document.querySelectorAll('body > header,body > main,body > footer,body > .mobile-nav').forEach(e=>e.inert=true);document.querySelector('#skip-intro').focus();
-  if(options.short&&progress.name){loader.style.display='none';root.classList.add('active','returning');returning.hidden=false;returning.textContent='The bells remember you, '+progress.name+'.';vista.src=RAW+'backgrounds/BG_S03_Ashen_Gate.png';if(await wait(3000,signal))enter();return}
+  if(options.short&&progress.name){loader.style.display='none';root.classList.add('active','returning');returning.hidden=false;returning.textContent='The bells remember you, '+progress.name+'.';vista.src=RAW+'bg/S03.png';if(await wait(3000,signal))enter();return}
   root.classList.remove('returning');
   // Prefetch only the approved surface views and the ten E01s while the candle burns.
   [...INTRO_SHOTS.filter(s=>s.path).map(s=>s.path.startsWith('assets/')?s.path:RAW+s.path),...WITNESSES.map(w=>portrait(w.id))].forEach(url=>{const im=new Image();im.src=url});

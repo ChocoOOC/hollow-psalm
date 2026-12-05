@@ -1,9 +1,9 @@
-import{calendarPage,bindCalendar,CALENDAR_INSCRIPTIONS}from'./calendar.js?v=1361';
-import{RAW,WITNESSES,portrait,WHISPERS}from'./data.js?v=1361';
-import{EXTRA_INSCRIPTIONS}from'./experience-data.js?v=1361';
-import{progress,registerExtensions}from'./experience.js?v=1361';
-import{P3}from'./phase3-data.js?v=1361';
-import{bindSurvey}from'./survey.js?v=1361';
+import{calendarPage,bindCalendar,CALENDAR_INSCRIPTIONS}from'./calendar.js?v=1362';
+import{RAW,WITNESSES,portrait,WHISPERS}from'./data.js?v=1362';
+import{EXTRA_INSCRIPTIONS}from'./experience-data.js?v=1362';
+import{progress,registerExtensions}from'./experience.js?v=1362';
+import{P3}from'./phase3-data.js?v=1362';
+import{bindSurvey}from'./survey.js?v=1362';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];export const ink=s=>new TextDecoder().decode(Uint8Array.from(atob(s),c=>c.charCodeAt(0)));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const BANDS=[0,70,128,190,247,307,376,494].map(n=>n/494);

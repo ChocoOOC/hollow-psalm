@@ -1,8 +1,8 @@
-import{ashSeal}from'./calendar.js?v=1361';
-import{registerPhase3,bindPhase3,decorateInscriptions,collectLit,refreshP3Counters,journalPage,descentPage,threadsPage,daysPage,noticesPage,secondTestimony,nextHTML,ownerControls,openFragments,unlitPage,calendarPreview,phase3Rewards}from'./phase3.js?v=1361';
-import{RAW,EXPRESSIONS,WITNESSES,portrait,WHISPERS,SEALED}from'./data.js?v=1361';
-import{progress,cityPage,arrivalsPage,bindExperience,clearDrawerState,updateCounter,progressPage,standaloneLedger,homeProgress,secondAccountSeal}from'./experience.js?v=1361';
-import{createArrival}from'./arrival.js?v=1361';
+import{ashSeal}from'./calendar.js?v=1362';
+import{registerPhase3,bindPhase3,decorateInscriptions,collectLit,refreshP3Counters,journalPage,descentPage,threadsPage,daysPage,noticesPage,secondTestimony,nextHTML,ownerControls,openFragments,unlitPage,calendarPreview,phase3Rewards}from'./phase3.js?v=1362';
+import{RAW,EXPRESSIONS,WITNESSES,portrait,WHISPERS,SEALED}from'./data.js?v=1362';
+import{progress,cityPage,arrivalsPage,bindExperience,clearDrawerState,updateCounter,progressPage,standaloneLedger,homeProgress,secondAccountSeal}from'./experience.js?v=1362';
+import{createArrival}from'./arrival.js?v=1362';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const main=$('#content'),intro=$('#intro');
 const storage={get(k){try{return localStorage.getItem('hollow.'+k)}catch{return null}},set(k,v){try{localStorage.setItem('hollow.'+k,v)}catch{}}};

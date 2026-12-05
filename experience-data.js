@@ -15,32 +15,32 @@ export const DISTRICTS=[
       {
         "code": "M01",
         "name": "Empty Square",
-        "path": "backgrounds/BG_M01_Empty_Square.png"
+        "path": "bg/M01.png"
       },
       {
         "code": "M02",
         "name": "Brenn Store",
-        "path": "backgrounds/BG_M02_Brenn_Store.png"
+        "path": "bg/M02.png"
       },
       {
         "code": "M03",
         "name": "Butcher Row",
-        "path": "backgrounds/BG_M03_Butcher_Row.png"
+        "path": "bg/M03.png"
       },
       {
         "code": "M04",
         "name": "Market Watchtower",
-        "path": "backgrounds/BG_M04_Market_Watchtower.png"
+        "path": "bg/M04.png"
       },
       {
         "code": "M05",
         "name": "Slaughterhouse Cellar",
-        "path": "backgrounds/BG_M05_Slaughterhouse_Cellar.png"
+        "path": "bg/M05.png"
       },
       {
         "code": "M06",
         "name": "Hidden Market Vault",
-        "path": "backgrounds/BG_M06_Hidden_Market_Vault.png"
+        "path": "bg/M06.png"
       }
     ]
   },
@@ -60,42 +60,42 @@ export const DISTRICTS=[
       {
         "code": "I01",
         "name": "Reception",
-        "path": "backgrounds/BG_I01_Reception.png"
+        "path": "bg/I01.png"
       },
       {
         "code": "I02",
         "name": "Common Wards",
-        "path": "backgrounds/BG_I02_Common_Wards.png"
+        "path": "bg/I02.png"
       },
       {
         "code": "I03",
         "name": "Surgical Theatre",
-        "path": "backgrounds/BG_I03_Surgical_Theatre.png"
+        "path": "bg/I03.png"
       },
       {
         "code": "I04",
         "name": "Apothecary",
-        "path": "backgrounds/BG_I04_Apothecary.png"
+        "path": "bg/I04.png"
       },
       {
         "code": "I05",
         "name": "Quarantine Wing",
-        "path": "backgrounds/BG_I05_Quarantine_Wing.png"
+        "path": "bg/I05.png"
       },
       {
         "code": "I06",
         "name": "Morgue",
-        "path": "backgrounds/BG_I06_Morgue.png"
+        "path": "bg/I06.png"
       },
       {
         "code": "I07",
         "name": "Lower Research Annex",
-        "path": "backgrounds/BG_I07_Lower_Research_Annex.png"
+        "path": "bg/I07.png"
       },
       {
         "code": "I08",
         "name": "Physician's Refuge",
-        "path": "backgrounds/BG_I08_Physician's_Refuge.png"
+        "path": "bg/I08.png"
       }
     ]
   },
@@ -115,32 +115,32 @@ export const DISTRICTS=[
       {
         "code": "C01",
         "name": "Fallen Promenade",
-        "path": "backgrounds/BG_C01_Fallen_Promenade.png"
+        "path": "bg/C01.png"
       },
       {
         "code": "C02",
         "name": "House D'Arvayne",
-        "path": "backgrounds/BG_C02_House_D'Arvayne.png"
+        "path": "bg/C02.png"
       },
       {
         "code": "C03",
         "name": "Sealed Treasury",
-        "path": "backgrounds/BG_C03_Sealed_Treasury.png"
+        "path": "bg/C03.png"
       },
       {
         "code": "C04",
         "name": "Magistrate Hall",
-        "path": "backgrounds/BG_C04_Magistrate_Hall.png"
+        "path": "bg/C04.png"
       },
       {
         "code": "C05",
         "name": "Mourning Gardens",
-        "path": "backgrounds/BG_C05_Mourning_Gardens.png"
+        "path": "bg/C05.png"
       },
       {
         "code": "C06",
         "name": "Family Crypts",
-        "path": "backgrounds/BG_C06_Family_Crypts.png"
+        "path": "bg/C06.png"
       }
     ]
   },
@@ -160,37 +160,37 @@ export const DISTRICTS=[
       {
         "code": "T01",
         "name": "Pilgrim Stair",
-        "path": "backgrounds/BG_T01_Pilgrim_Stair.png"
+        "path": "bg/T01.png"
       },
       {
         "code": "T02",
         "name": "Hall of Supplication",
-        "path": "backgrounds/BG_T02_Hall_of_Supplication.png"
+        "path": "bg/T02.png"
       },
       {
         "code": "T03",
         "name": "Confessional Galleries",
-        "path": "backgrounds/BG_T03_Confessional_Galleries.png"
+        "path": "bg/T03.png"
       },
       {
         "code": "T04",
         "name": "Sanctuary of Broken Halos",
-        "path": "backgrounds/BG_T04_Sanctuary_of_Broken_Halos.png"
+        "path": "bg/T04.png"
       },
       {
         "code": "T05",
         "name": "Grand Bell Tower",
-        "path": "backgrounds/BG_T05_Grand_Bell_Tower.png"
+        "path": "bg/T05.png"
       },
       {
         "code": "T06",
         "name": "Choir Chambers",
-        "path": "backgrounds/BG_T06_Choir_Chambers.png"
+        "path": "bg/T06.png"
       },
       {
         "code": "T07",
         "name": "Reliquary",
-        "path": "backgrounds/BG_T07_Reliquary.png"
+        "path": "bg/T07.png"
       }
     ]
   },
@@ -210,7 +210,7 @@ export const DISTRICTS=[
       {
         "code": "S04",
         "name": "Old Pilgrim Quarter",
-        "path": "backgrounds/BG_S04_Old_Pilgrim_Quarter.png"
+        "path": "bg/S04.png"
       }
     ]
   },
@@ -230,7 +230,7 @@ export const DISTRICTS=[
       {
         "code": "S01",
         "name": "Cemetery of Unspoken Names",
-        "path": "backgrounds/BG_S01_Cemetery_of_Unspoken_Names.png"
+        "path": "bg/S01.png"
       }
     ]
   },
@@ -250,7 +250,7 @@ export const DISTRICTS=[
       {
         "code": "S02",
         "name": "Municipal Sewers",
-        "path": "backgrounds/BG_S02_Municipal_Sewers.png"
+        "path": "bg/S02.png"
       }
     ]
   },
@@ -270,7 +270,7 @@ export const DISTRICTS=[
       {
         "code": "S03",
         "name": "Ashen Gate",
-        "path": "backgrounds/BG_S03_Ashen_Gate.png"
+        "path": "bg/S03.png"
       }
     ]
   },
@@ -290,7 +290,7 @@ export const DISTRICTS=[
       {
         "code": "S05",
         "name": "Mourning Aqueduct",
-        "path": "backgrounds/BG_S05_Mourning_Aqueduct.png"
+        "path": "bg/S05.png"
       }
     ]
   }
